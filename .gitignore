@@ -1,0 +1,95 @@
+# ACVTT Project Git Ignore Rules
+# 数据文件夹（太大，不上传）
+datasets/
+outputs/
+checkpoints/
+logs/
+results/
+fusion_data/
+.ipynb_checkpoints/
+
+# 大文件/模型文件
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.h5py
+*.zip
+*.tar.gz
+*.7z
+
+# 训练中间文件
+events.out.tfevents.*
+*.tfevents.*
+tensorboard/
+
+# Python 缓存和虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+pip-wheel-metadata/
+
+# IDE 和编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.code-workspace
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# 日志文件
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 临时文件
+*.tmp
+*.temp
+*.cache
+.cache/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+*.pid
+*.seed
+*.pid.lock
+
+# 配置文件（可选上传，这里排除备份文件）
+*.bak
+*.backup
+*.old
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
